@@ -2,10 +2,10 @@
 
 ## **_Table of Contents_**
 
-[i) _Purpose._](#purpose)
-[ii) _Audience._](#audience)
-[iii) _Motivation._](#motivation)
-[iv) _Future Goals._](#future-goals)
+[i) **_Purpose._**](#purpose)
+[ii) **_Audience._**](#audience)
+[iii) **_Motivation._**](#motivation)
+[iv) **_Future Goals._**](#future-goals)
 
 ### [1. Installation.](Installation.md)
 * [Downloading.]()
