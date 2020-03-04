@@ -7,12 +7,12 @@
 [iii) **_Motivation._**](#motivation)
 [iv) **_Future Goals._**](#future-goals)
 
-### [1. Installation.](Installation.md)
+### [1. Installation.](Installation)
 * [Downloading.]()
 * [Installing in Blender.]()
 * [Navigating the UI.]()
 
-### [2. Usage.](Usage.md)
+### [2. Usage.](Usage)
 * [Floorplans]()
     - [Creation]()
     - [Propeties]()
@@ -36,7 +36,7 @@
     - [Propeties]()
 * [_General Tips_]()
 
-### [3. Development](Development.md)
+### [3. Development](Development)
 * [Getting Started](Development.md#1.-getting-started)
 * [Project Structure](Development.md#2.-project-structure)
 * [Environment Setup](Development.md#3.-environment-setup)
