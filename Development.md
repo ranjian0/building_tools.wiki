@@ -86,7 +86,7 @@ where `mod` is the name of the module.
 
 To start contributing to the development of `Building Tool` you need to have the appropriate environment setup. Developing blender addons can be a somewhat tricky especially when using an external editor. I will provide a short overview of my setup for developing `Building Tool`.
 
-1. You will need to get [ScriptWatcher]().
+1. You will need to get [ScriptWatcher](https://github.com/wisaac407/blender-script-watcher).
 >A very handy blender addon I stumbled across that watches your project files in blender and runs your addon when you make changes.
 
 2. Once ScriptWatcher is installed in blender, locate the ScriptWacher panel which should be in the `Properties` editor under the `Scene` tab.
