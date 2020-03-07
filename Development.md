@@ -97,4 +97,25 @@ To avoid having to repeat this steps every time, you can save the current blende
 
 ## 4. Making Changes
 
+At this point, making changes to the building tools source code should not be a scary endeavour. You should be able to fix issues, add new features and refactor appropriately.
+
+It is advisable of course to take the time to understand the portions of code you would like to change. Be sure to maintain a style consistent with the rest of the source code. I personally use `black` to handle python style, but occasionaly prefer the freedom of deciding on my own.
+
+Unfortunately, there are no tests available to prevent blunders during development. This means that it's up to the developer to ensure that changes do what is intended.
+
+In general, the following hints apply:-
+* Run `Blender` from a terminal. This allows you to watch all output from the addon including errors when testing functionality.
+
+* Make small changes and test often.
+
+* If adding/removing new classes, ensure you register/unregister them. Errors relating to this issue are usually vague and not helpful.
+
+* When adding new properties, caution should be taken when defining `update` functions. Blenders documentation warns users about `Infinite Recursion`, but errors relating to this issue can be vague and seem unrelated to recursion.
+
+* If you feel that a piece of code is used often or that it could be usefull in other areas of the addon, consider adding it in the `utils` module.
+
+* As part of a consistent style, I have made greate effort to keep the length of functions reasonable. Less that `40 lines` is preffered.
+
 ## 5. Submitting Pull Requests
+
+Once you are happy with the changes you have made, push them to your fork and create a pull request.
