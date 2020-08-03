@@ -7,10 +7,10 @@ The first step to using `Building Tool` is installing it in Blender.
 * Head over to the `Releases` tab in the main Github Repo.
 ![Releases](images/releases_page.png)
 * Find the latest release.
-* Download the `source.zip` file.
-![Source](images/source_code_zip.png)
+* Download the `building_tools-vVERSION.zip` file.
+![Source](https://i.imgur.com/b8ZGBDe.png)
 
-> It is is recommended that you use this addon with Blender 2.80 and above.
+> This addon doesn't support older versions than Blender 2.83, but it should work in 2.80 or above.
 
 > It is also recommended to rename the zip file to say `building_tool.zip` as opposed to `building_tool-vX.X.X.zip`. See Github issue #20 for more on this.
 
