@@ -5,7 +5,7 @@ The first step to using `Building Tool` is installing it in Blender.
 ### __1. Downloading__
 
 * Head over to the `Releases` tab in the main Github Repo.
-![Releases](images/releases_page.png)
+![Releases](https://i.imgur.com/snWawKG.png)
 * Find the latest release.
 * Download the `building_tools-vVERSION.zip` file.
 ![Source](https://i.imgur.com/b8ZGBDe.png)
