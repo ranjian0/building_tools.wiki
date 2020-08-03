@@ -28,7 +28,7 @@
 
 The source code for building tool is laid out in an obvious manner.
 
-    .core
+    .building
         .window
             __init__.py
             window.py
@@ -37,9 +37,22 @@ The source code for building tool is laid out in an obvious manner.
             window_types.py
 
         ...
+
         __init__.py
+        arch.py
+        custom.py
+        frame.py
         generic.py
-        register.py
+        material.py
+    
+    .road
+        .road
+            .__init__.py
+            .road.py
+            .road_ops.py
+            .road_props.py
+        __init__.py
+        array.py
 
     .utils
         util_common.py
@@ -65,15 +78,20 @@ Finaly, the guts of the addon is a folder called `core`. This folder contains co
 
 The modules include:
 
-* `window`
+* `balcony`
 * `door`
-* `roof`
+* `fill`
+* `floor`
 * `floorplan`
-* `floors`
+* `multigroup`
+* `railing`
+* `roof`
+* `stairs`
+* `window`
 
 with more to be added.
 
-Each of this modules contains at least 5 python files:
+Most modules contain the following 5 python files:
 * `__init__.py`
 * `mod.py` - contains a class to `build` geometry and `validate` the blender context.
 * `mod_ops.py` - contains operators required by the module
@@ -103,7 +121,7 @@ It is advisable of course to take the time to understand the portions of code yo
 
 Unfortunately, there are no tests available to prevent blunders during development. This means that it's up to the developer to ensure that changes do what is intended.
 
-In general, the following hints apply:-
+In general, the following hints apply:
 * Run `Blender` from a terminal. This allows you to watch all output from the addon including errors when testing functionality.
 
 * Make small changes and test often.
