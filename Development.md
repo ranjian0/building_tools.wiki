@@ -28,13 +28,13 @@
 
 The source code for building tool is laid out in an obvious manner.
 
-    assets
-    docs
-    tests
-    btools
+    assets/
+    docs/
+    tests/
+    btools/
         __init__.py
-        .building
-            .window
+        .building/
+            .window/
                 __init__.py
                 window.py
                 window_ops.py
@@ -45,10 +45,10 @@ The source code for building tool is laid out in an obvious manner.
             __init__.py
             generic.py
             ...
-        .road
-            road
+        .road/
+            road/
             __init__.py
-        .utils
+        .utils/
             util_common.py
             util_geometry.py
             util_material.py
