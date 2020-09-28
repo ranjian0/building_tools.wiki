@@ -20,10 +20,6 @@ _A lot has changed since then, I have drawn inspiration from other sources and t
 ## _Future Goals_
 
 _It's always exciting to think about the future._
-
 _The most important goal for `Building Tools` is to be a stable smooth working product that users enjoy._
-
 _It is also my hope that building tool will nurture a community of both developers and artists that will allow it to grow beyond itself._
-
-_Finally, I would love to see building tool rise as a commercially successful open source project much like its parent Blender._
 
