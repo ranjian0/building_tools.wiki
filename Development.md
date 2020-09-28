@@ -2,31 +2,25 @@
 
 ## 1. Getting Started
 
-> A basic understanding of Github, Git and blender python API is required.
+> A basic understanding of Python, Github, Git and Blender API is required.
 
 - Make sure you have the following:
     1. [Blender.](https://www.blender.org/)
     2. [Git.](https://git-scm.com/downloads)
-    3. Text Editor / IDE of your choice for python.
-
-        e.g
+    3. Text Editor / IDE (
         [Sublime Text](https://www.sublimetext.com/),
         [Visual Studio code](https://code.visualstudio.com/),
-        [Pycharm](https://www.jetbrains.com/pycharm/) etc.
-
+        [Pycharm](https://www.jetbrains.com/pycharm/) )
     4. [Github](https://www.github.com) account.
 
-- Navigate to this project's [repository](https://github.com/ranjian0/building_tool).
-
+- Navigate to this project's [repository](https://github.com/ranjian0/building_tools).
 - Fork the project.
-
 - Navigate to the newly created fork in your Github account.
-
 - Clone the project into your local machine.
 
 ## 2. Project Structure
 
-The source code for building tool is laid out in an obvious manner.
+The source code for building tool is laid out as follows.
 
     assets/
     docs/
@@ -67,11 +61,11 @@ At the root of the `btools` folder, `__init__.py` can be found which serves as t
 
 Also in the `btools` folder is a `utils` folder. This contains a collection of useful, reusable modules and functions. Great effort has been taken to keep related functionality in common files.
 
-Finally, the guts of the addon are in the folders `building` and `road`. These folders contain collections of modules alongside some python files. The files include:
+Finally, the guts of the addon are in the folders `building` and `road`. These folders contain collections of packages alongside some python files. The files include:
 * `__init__.py`
-* `generic.py` - contains all properties that are used by more than one module.
+* `generic.py` - contains all properties that are used by more than one package.
 
-The modules include:
+The packages include:
 
 * `window`
 * `door`
@@ -84,20 +78,20 @@ The modules include:
 
 with more to be added.
 
-Each of these modules contains at least 5 python files:
+Each of these packages contains at least 5 python files:
 * `__init__.py`
-* `mod.py` - contains a class to `build` geometry and `validate` the blender context.
-* `mod_ops.py` - contains operators required by the module
-* `mod_props.py` - contains properties required by the module.
-* `mod_types.py` - contains helper functions used by the module operator.
+* `foo.py` - contains a class to `build` geometry and `validate` the blender context.
+* `foo_ops.py` - contains blender operators.
+* `foo_props.py` - contains blender properties.
+* `foo_types.py` - contains helper functions used by the operators.
 
-where `mod` is the name of the module.
+where `foo` is the name of the package.
 
 The root of the project also contains a `tests` folder.
 
-The `tests` folder contains per-module test files e.g tests for the `floors` module will be found in the test module called `test_floors.py`.
+The `tests` folder contains test files for packages contained in the `building` and `road` folders e.g tests for the `floors` package will be found in the test module called `test_floors.py`.
 
-Also in the `tests` folder is a `__main__.py` file that should be run from within blender python in order to run the tests. A command to run the test can look as follows:
+Also in the `tests` folder is a `__main__.py` file that should be run from within blender. A command to run the test can look as follows:
 
 `blender --window-geometry 0 0 1 1 --no-window-focus -P tests/__main__.py`
 
