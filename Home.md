@@ -1,48 +1,4 @@
-# **Building Tool Wiki**
-
-## **_Table of Contents_**
-
-[i) **_Purpose._**](#purpose)
-[ii) **_Audience._**](#audience)
-[iii) **_Motivation._**](#motivation)
-[iv) **_Future Goals._**](#future-goals)
-
-### [1. Installation.](Installation)
-* [Downloading.]()
-* [Installing in Blender.]()
-* [Navigating the UI.]()
-
-### [2. Usage.](Usage)
-* [Floorplans]()
-    - [Creation]()
-    - [Properties]()
-* [Floors]()
-    - [Creation]()
-    - [Properties]()
-* [Doors]()
-    - [Creation]()
-    - [Properties]()
-* [Windows]()
-    - [Creation]()
-    - [Properties]()
-* [Roofs]()
-    - [Creation]()
-    - [Properties]()
-* [Balcony]()
-    - [Creation]()
-    - [Properties]()
-* [Railing]()
-    - [Creation]()
-    - [Properties]()
-* [_General Tips_]()
-
-### [3. Development](Development)
-* [Getting Started](Development.md#1.-getting-started)
-* [Project Structure](Development.md#2.-project-structure)
-* [Environment Setup](Development.md#3.-environment-setup)
-* [Making Changes](Development.md#4.-making-changes)
-* [Submiting Pull Requests](Development.md#5.-submitting-pull-requests)
-
+# **Building Tools Wiki**
 
 ## _Purpose_
 
