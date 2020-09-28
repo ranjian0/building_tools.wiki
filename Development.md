@@ -1,6 +1,6 @@
 # **Building Tool Development Guide**
 
-## 1. Getting Started
+## [1. Getting Started](Getting_Started)
 
 > A basic understanding of Github, Git and blender python API is required.
 
@@ -24,7 +24,7 @@
 
 - Clone the project into your local machine.
 
-## 2. Project Structure
+## [2. Project Structure](Project_Structure)
 
 The source code for building tool is laid out in an obvious manner.
 
@@ -104,7 +104,7 @@ Also in the `tests` folder is a `__main__.py` file that should be run from withi
 This command will run the tests in an unfocussed blender window. Tests must be run from within blender to provide the proper context and extra modules such as `bpy`.
 
 
-## 3. Environment Setup
+## [3. Environment Setup](Environment_Setup)
 
 To start contributing to the development of `Building Tool` you need to have the appropriate environment setup. Developing blender addons can be somewhat tricky especially when using an external editor. I will provide a short overview of my setup for developing `Building Tool`.
 
@@ -117,7 +117,7 @@ To start contributing to the development of `Building Tool` you need to have the
 
 To avoid having to repeat these steps every time, you can save the current blender workspace as a file, say `building_tool_dev.blend`. Then in the SciptWatcher settings, enable the `Watch on startup` checkbox. Now every time you open the _.blend_ file, everything will already be setup.
 
-## 4. Making Changes
+## [4. Making Changes](Making_Changes)
 
 At this point, making changes to the building tools source code should not be a scary endeavour. You should be able to fix issues, add new features and refactor appropriately.
 
@@ -138,6 +138,6 @@ In general, the following hints apply:-
 
 * As part of a consistent style, I have made great effort to keep the length of functions reasonable. Less than `40 lines` is preferred.
 
-## 5. Submitting Pull Requests
+## [5. Submitting Pull Requests](Pull_Requests)
 
 Once you are happy with the changes you have made, push them to your fork and create a pull request.
