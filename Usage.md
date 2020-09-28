@@ -2,7 +2,9 @@
 
 ### __Floor Plan__
 * Press `Create Floorplan` to add a plane.
+![Add Floorplan](https://user-images.githubusercontent.com/61296356/94455385-472f7b80-01b3-11eb-9cb8-ca9f189523ab.png)
 * Select the Floorplan type.
+![Floorplan types](https://user-images.githubusercontent.com/61296356/94456743-eb192700-01b3-11eb-98de-bc6679ee98b9.png)
 * Adjust settings.
 
 ### __Floor__
