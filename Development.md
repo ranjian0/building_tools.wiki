@@ -1,6 +1,6 @@
-# **Building Tool Development Guide**
+# **Building Tools Development Guide**
 
-## [1. Getting Started](Getting_Started)
+## 1. Getting Started
 
 > A basic understanding of Github, Git and blender python API is required.
 
@@ -24,7 +24,7 @@
 
 - Clone the project into your local machine.
 
-## [2. Project Structure](Project_Structure)
+## 2. Project Structure
 
 The source code for building tool is laid out in an obvious manner.
 
@@ -59,9 +59,9 @@ The source code for building tool is laid out in an obvious manner.
 
 The main addon folder is named `btools`.
 
-At the root of the `btools` folder `__init__.py` can be found which serves as the addon initialization. You can expect to find:
+At the root of the `btools` folder, `__init__.py` can be found which serves as the addon initialization. You can expect to find:
 
-* The addon `bl_info` used by Blender's Python API for addon meta data.
+* The addon `bl_info` used by Blender's Python API for addon metadata.
 * UI definition for the addon's main panels.
 * `register` and `unregister` functions.
 
@@ -104,20 +104,20 @@ Also in the `tests` folder is a `__main__.py` file that should be run from withi
 This command will run the tests in an unfocussed blender window. Tests must be run from within blender to provide the proper context and extra modules such as `bpy`.
 
 
-## [3. Environment Setup](Environment_Setup)
+## 3. Environment Setup
 
 To start contributing to the development of `Building Tool` you need to have the appropriate environment setup. Developing blender addons can be somewhat tricky especially when using an external editor. I will provide a short overview of my setup for developing `Building Tool`.
 
 1. You will need to get [ScriptWatcher](https://github.com/wisaac407/blender-script-watcher).
->A very handy blender addon I stumbled across that watches your project files in blender and runs your addon when you make changes.
+>A very handy blender addon I stumbled across that watches your project files in Blender and runs your addon when you make changes.
 
-2. Once ScriptWatcher is installed in blender, locate the ScriptWacher panel which should be in the `Properties` editor under the `Scene` tab.
+2. Once ScriptWatcher is installed in Blender, locate the ScriptWacher panel which should be in the `Properties` editor under the `Scene` tab.
 
 3. Point ScriptWacher to the `__init__.py` file at the root of your local `Building Tool` development sources. Click `Watch Script` to run `Building Tool` in the current blender workspace.
 
 To avoid having to repeat these steps every time, you can save the current blender workspace as a file, say `building_tool_dev.blend`. Then in the SciptWatcher settings, enable the `Watch on startup` checkbox. Now every time you open the _.blend_ file, everything will already be setup.
 
-## [4. Making Changes](Making_Changes)
+## 4. Making Changes
 
 At this point, making changes to the building tools source code should not be a scary endeavour. You should be able to fix issues, add new features and refactor appropriately.
 
@@ -138,6 +138,6 @@ In general, the following hints apply:-
 
 * As part of a consistent style, I have made great effort to keep the length of functions reasonable. Less than `40 lines` is preferred.
 
-## [5. Submitting Pull Requests](Pull_Requests)
+## 5. Submitting Pull Requests
 
 Once you are happy with the changes you have made, push them to your fork and create a pull request.
