@@ -7,7 +7,7 @@
   * [Window](https://github.com/ranjian0/building_tools/wiki/Usage#window)
   * [Multigroup](https://github.com/ranjian0/building_tools/wiki/Usage#multigroup)
   * [Balcony](https://github.com/ranjian0/building_tools/wiki/Usage#balcony)
-  * [Stairs](https://github.com/ranjian0/building_tools/wiki/Usage#Stairs)
+  * [Stairs](https://github.com/ranjian0/building_tools/wiki/Usage#stairs)
   * [Roof](https://github.com/ranjian0/building_tools/wiki/Usage#roof)
 * [**Development**](https://github.com/ranjian0/building_tools/wiki/Development)
   * [Getting Started](https://github.com/ranjian0/building_tools/wiki/Development#1-getting-started)
