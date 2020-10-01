@@ -1,7 +1,7 @@
 * [**Home**](https://github.com/ranjian0/building_tools/wiki/Home)
 * [**Installation**](https://github.com/ranjian0/building_tools/wiki/Installation)
 * [**Usage**](https://github.com/ranjian0/building_tools/wiki/Usage)
-  * [Floorplan](https://github.com/ranjian0/building_tools/wiki/Usage#floor-plan)
+  * [Floorplan](https://github.com/ranjian0/building_tools/wiki/Floorplan)
   * [Floor](https://github.com/ranjian0/building_tools/wiki/Usage#floor)
   * [Door](https://github.com/ranjian0/building_tools/wiki/Usage#door)
   * [Window](https://github.com/ranjian0/building_tools/wiki/Usage#window)
