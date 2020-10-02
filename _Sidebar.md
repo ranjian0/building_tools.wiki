@@ -9,6 +9,7 @@
   * [Balcony](https://github.com/ranjian0/building_tools/wiki/Usage#balcony)
   * [Stairs](https://github.com/ranjian0/building_tools/wiki/Usage#stairs)
   * [Roof](https://github.com/ranjian0/building_tools/wiki/Usage#roof)
+  * [Material](https://github.com/ranjian0/building_tools/wiki/Usage#material)
 * [**Development**](https://github.com/ranjian0/building_tools/wiki/Development)
   * [Getting Started](https://github.com/ranjian0/building_tools/wiki/Development#1-getting-started)
   * [Project Structure](https://github.com/ranjian0/building_tools/wiki/Development#2-project-structure)
