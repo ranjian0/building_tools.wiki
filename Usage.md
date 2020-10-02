@@ -10,7 +10,7 @@ The tools layout as of version `1.0.5` is:
 ## Context
 
 Notice how some tools are greyed out from the image above. This is usually an indicator that the current blender context is incorrect.
-Tools work in either `Object Mode` or `Edit Mode` with most tools working in `Edit Mode`. In particular, only the `Create Floorplan` tools works
+Tools work in either `Object Mode` or `Edit Mode` with most tools working in `Edit Mode`. In particular, only the `Create Floorplan` tool works
 in `Object Mode` as of version `1.0.5`.
 
 After switching to `Edit Mode`, we can see that the other tools are now active.
@@ -26,10 +26,9 @@ This means for instance that when using tools, you should expect to access prope
 
 ![](https://i.imgur.com/YBtzhXg.png)
 
-You should expect properties to have clear descriptive names and if in doubt, **hovering** over a property provides a lengthier description
-of what it does.
+Properties have descriptive names and if in doubt, **hovering** over a property provides a lengthier description of what it does.
 
-Some properties are used across multiple tools for general operations such as `positioning`, `sizing`, `arraying` etc. e.g You can expect to find
+Some properties are used across multiple tools for general operations such as `positioning`, `sizing`, `arraying` etc. You can expect to find
 the `Size` and `Offset` properties on a majority of the tools.
 
 ![](https://i.imgur.com/4yS4VqA.png)
@@ -74,7 +73,7 @@ This section provides the user with options to set the material for the active f
 
 ## Tips and Suggestions
 
-`Building Tools` is designed to augment a user's workflow by reducing monotonous tasks. This means that users are encouraged to pursue their own creating freedom when using the tools. Few constraints have been placed on how and when you use the tools. It is completely possible to use only the window tool in a project if that is the part of your workflow you need help with. Some other tips include:-
+`Building Tools` is designed to augment a user's workflow by reducing monotonous tasks. This means that users are encouraged to pursue their own creative freedom when using the tools. Few constraints have been placed on how and when to use the tools. It is completely possible to use only the window tool in a project if that is the part of your workflow you need help with. Some other tips include:-
 
 - **You can make your own floorplans**. Just make sure they are flat and filled with faces.
 - You can **perform normal editing operations like extruding and beveling** when using the tools.
