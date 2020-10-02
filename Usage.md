@@ -1,5 +1,3 @@
-## **Using the addon**
-
 ## Layout
 
 `Building tools` provides a set of tools which allow users to progressively add details to building models. The tools are arranged from top
