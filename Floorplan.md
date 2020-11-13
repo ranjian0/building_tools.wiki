@@ -1,4 +1,4 @@
-### __Creating Floorplant__
+### __Creating Floorplan__
 * Press `Create Floorplan` to add a plane.
   ![Add floorplan1](https://user-images.githubusercontent.com/61296356/94461821-ec018700-01ba-11eb-9d68-117896007b25.gif)
 
