@@ -8,5 +8,3 @@
 
 * Adjust settings.
 
-
-file:///home/ranjian0/Pictures/floorplan-full.png
