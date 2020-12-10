@@ -7,3 +7,6 @@
 ![Select Floorplan type1](https://user-images.githubusercontent.com/61296356/94464073-3c2e1880-01be-11eb-85d3-44c068d034e1.gif)
 
 * Adjust settings.
+
+
+file:///home/ranjian0/Pictures/floorplan-full.png
