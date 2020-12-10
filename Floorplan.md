@@ -1,10 +1,26 @@
 ### __Creating Floorplan__
-* Press `Create Floorplan` to add a plane.
-  ![Add floorplan1](https://user-images.githubusercontent.com/61296356/94461821-ec018700-01ba-11eb-9d68-117896007b25.gif)
 
-* Select the Floorplan type. 
-  > ![Select Floorplan type](https://user-images.githubusercontent.com/61296356/94463878-efe2d880-01bd-11eb-9e00-b36ed86d1b75.gif)
-![Select Floorplan type1](https://user-images.githubusercontent.com/61296356/94464073-3c2e1880-01be-11eb-85d3-44c068d034e1.gif)
+Building tools provides the user with a couple of different floor plan options to get started quickly.
 
-* Adjust settings.
+They include:
+1. Rectangular Floor plan.
+2. Composite Floor plan.
+3. Circular Floor plan.
+4. H-Shaped Floor plan.
+5. Random Floor plan.
+
+Usage can be seen below:
+
+![floorplan-small](https://user-images.githubusercontent.com/13909505/101748630-db845b80-3add-11eb-86c8-247c8f3a54fc.gif)
+
+As seen above, building tools provides some convenient properties to drive the shape of the floor plans.
+
+If a user is not satisfied with the available options, building tools allows users to make their own floor plans. The only constraint is that the mesh must be completely flat.
+
+Here is an example:
+
+![custom-small](https://user-images.githubusercontent.com/13909505/101749246-93196d80-3ade-11eb-976f-cd6466845d53.gif)
+
+
+
 
