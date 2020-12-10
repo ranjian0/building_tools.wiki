@@ -15,7 +15,8 @@ Usage can be seen below:
 
 As seen above, building tools provides some convenient properties to drive the shape of the floor plans.
 
-If a user is not satisfied with the available options, building tools allows users to make their own floor plans. The only constraint is that the mesh must be completely flat.
+If a user is not satisfied with the available options, building tools **allows users to make their own floor plans**. 
+> The only constraint is that the _**mesh must be completely flat**_.
 
 Here is an example:
 
