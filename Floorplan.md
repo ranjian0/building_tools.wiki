@@ -1,5 +1,3 @@
-### __Creating Floorplan__
-
 Building tools provides the user with a couple of different floor plan options to get started quickly.
 
 They include:
