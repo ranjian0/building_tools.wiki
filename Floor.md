@@ -1,4 +1,3 @@
-### __Floor__
 Floors are the second step of building generation.
 
 The steps are to make floors are:
