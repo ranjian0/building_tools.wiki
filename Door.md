@@ -1,5 +1,3 @@
-### __Door__
-
 The tool to create doors is aptly named **Add Door**.
 
 ### Context requirements for this tool are:
