@@ -1,8 +1,6 @@
-Floors are the second step of building generation.
+Floors are the second step of building generation and can be created as follows:
 
-The steps are to make floors are:
-
-1.Select a Floorplan and go to **Edit Mode**.
+1. Select a Floorplan and go to **Edit Mode**.
 > All tools except floorplan tool operate in **Edit Mode**
 
 ![Select Floor1](https://user-images.githubusercontent.com/61296356/94461207-1b63c400-01ba-11eb-8560-1aeaaf4e415e.gif) 
