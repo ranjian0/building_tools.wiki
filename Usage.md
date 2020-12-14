@@ -1,6 +1,6 @@
 ## Layout
 
-`Building tools` provides a set of tools which allow users to progressively add details to building models. The tools are arranged from top
+`Building tools` provides a set of tools that allow users to progressively add details to building models. The tools are arranged from top
 to bottom with the bottom-most tools adding higher amounts of detail and also being more destructive.
 
 The tools layout as of version `1.0.5` is:
@@ -21,7 +21,7 @@ Tools that work in `Edit Mode` also usually require some type of selection conte
 
 ## Properties
 
-All tools have been designed to integrate nicely within blender. They behave in a similar fashion to other internal tools you may find in Blender.
+All tools have been designed to integrate nicely within Blender. They behave in a similar fashion to other internal tools you may find in Blender.
 This means for instance that when using tools, you should expect to access properties for the active tool at the bottom left panel.
 
 ![](https://i.imgur.com/YBtzhXg.png)
@@ -35,7 +35,7 @@ the `Size` and `Offset` properties on a majority of the tools.
 
 ## Materials
 
-`Building tools` also provides a way for users to quickly add materials to building objects/sections. The material tools are located on a separate panel just below the building tools.
+`Building tools` also provides a way for users to quickly add materials to building objects/sections. The material tools are located in a separate panel just below the main tools panel.
 
 <table>
 <tr>
@@ -54,7 +54,7 @@ There are three main sections in this panel.
 
 ### Face Maps
 
-Face maps are groups of faces that could have the same material. Face maps provide a quick way to group faces in anticipation for adding materials and textures. Users are free to add/remove face maps with the `+` and `-` buttons, add/remove faces from a face map using the `Assign` and `Remove` buttons and select/deselect faces that belong to a given face map.
+Face maps are groups of faces that could have the same material. Face maps provide a quick way to group faces in anticipation of adding materials and textures. Users are free to add/remove face maps with the `+` and `-` buttons, add/remove faces from a face map using the `Assign` and `Remove` buttons and select/deselect faces that belong to a given face map.
 
 ### UV Mapping
 
