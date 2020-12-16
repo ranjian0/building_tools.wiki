@@ -37,10 +37,9 @@ multigroup.
 
 5. **Fill types** - Provide general decorative elements placed on the multigroup surfaces.
 
-Bars | Glass Panes | Louvers
+Glass Panes | Louvers | Panels
 ---|---|---
-![window-bar](https://user-images.githubusercontent.com/13909505/101880048-58c5d400-3ba3-11eb-8b68-efd0076444d7.png) | ![window-glasspanes](https://user-images.githubusercontent.com/13909505/101880052-5a8f9780-3ba3-11eb-9887-cb452c13fb10.png) | ![window-louver](https://user-images.githubusercontent.com/13909505/101880055-5b282e00-3ba3-11eb-830c-4ff07abe01df.png)
-
+![multi-fill-glass](https://user-images.githubusercontent.com/13909505/102319861-8f796100-3f8c-11eb-9739-71195ee40ed8.png) | ![multi-fill-louver](https://user-images.githubusercontent.com/13909505/102319869-91432480-3f8c-11eb-8c0f-876ab622e373.png) | ![multi-fill-panels](https://user-images.githubusercontent.com/13909505/102319873-92745180-3f8c-11eb-8ee2-779091dd2ba5.png)
 
 
 The features mentioned above can be used in any combination to produce the desired multigroup elements. Extra options have been omitted for brevity but their use should be obvious through experimentation.
