@@ -1,4 +1,4 @@
-The roof tools allow users to create common roof styles painlessly. As of `Building Tools v1.0.6`, these include flat, hip, and gable roof types.
+The roof tools allow users to create common roof styles painlessly. As of `Building Tools v1.0.7`, these include flat, hip, and gable roof types.
 
 ### Context requirements:
 
