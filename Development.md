@@ -39,9 +39,6 @@ The source code for building tool is laid out as follows.
             __init__.py
             generic.py
             ...
-        .road/
-            road/
-            __init__.py
         .utils/
             util_common.py
             util_geometry.py
