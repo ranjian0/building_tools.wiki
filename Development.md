@@ -2,7 +2,7 @@
 
 ## 1. Getting Started
 
-> A basic understanding of Python, Github, Git and Blender API is required.
+> A basic understanding of Python, GitHub, Git and Blender API is required.
 
 - Make sure you have the following:
     1. [Blender.](https://www.blender.org/)
@@ -15,7 +15,7 @@
 
 - Navigate to this project's [repository](https://github.com/ranjian0/building_tools).
 - Fork the project.
-- Navigate to the newly created fork in your Github account.
+- Navigate to the newly created fork in your GitHub account.
 - Clone the project into your local machine.
 
 ## 2. Project Structure
@@ -48,17 +48,17 @@ The source code for building tool is laid out as follows.
 
 
 
-The main addon folder is named `btools`.
+The main add-on folder is named `btools`.
 
-At the root of the `btools` folder, `__init__.py` can be found which serves as the addon initialization. You can expect to find:
+At the root of the `btools` folder, `__init__.py` can be found which serves as the add-on initialization. You can expect to find:
 
-* The addon `bl_info` used by Blender's Python API for addon metadata.
-* UI definition for the addon's main panels.
+* The add-on `bl_info` used by Blender's Python API for add-on metadata.
+* UI definition for the add-on's main panels.
 * `register` and `unregister` functions.
 
 Also in the `btools` folder is a `utils` folder. This contains a collection of useful, reusable modules and functions. Great effort has been taken to keep related functionality in common files.
 
-Finally, the guts of the addon are in the folders `building` and `road`. These folders contain collections of packages alongside some python files. The files include:
+Finally, the guts of the add-on are in the folders `building` and `road`. These folders contain collections of packages alongside some python files. The files include:
 * `__init__.py`
 * `generic.py` - contains all properties that are used by more than one package.
 
@@ -92,15 +92,15 @@ Also in the `tests` folder is a `__main__.py` file that should be run from withi
 
 `blender --window-geometry 0 0 1 1 --no-window-focus -P tests/__main__.py`
 
-This command will run the tests in an unfocussed blender window. Tests must be run from within blender to provide the proper context and extra modules such as `bpy`.
+This command will run the tests in an unfocused blender window. Tests must be run from within blender to provide the proper context and extra modules such as `bpy`.
 
 
 ## 3. Environment Setup
 
-To start contributing to the development of `Building Tool` you need to have the appropriate environment setup. Developing blender addons can be somewhat tricky especially when using an external editor. I will provide a short overview of my setup for developing `Building Tool`.
+To start contributing to the development of `Building Tool` you need to have the appropriate environment setup. Developing blender add-ons can be somewhat tricky especially when using an external editor. I will provide a short overview of my setup for developing `Building Tool`.
 
 1. You will need to get [ScriptWatcher](https://github.com/wisaac407/blender-script-watcher).
->A very handy blender addon I stumbled across that watches your project files in Blender and runs your addon when you make changes.
+>A very handy blender add-on I stumbled across that watches your project files in Blender and runs your add-on when you make changes.
 
 2. Once ScriptWatcher is installed in Blender, locate the ScriptWacher panel which should be in the `Properties` editor under the `Scene` tab.
 
@@ -110,14 +110,12 @@ To avoid having to repeat these steps every time, you can save the current blend
 
 ## 4. Making Changes
 
-At this point, making changes to the building tools source code should not be a scary endeavour. You should be able to fix issues, add new features and refactor appropriately.
+At this point, making changes to the building tools source code should not be a scary endeavor. You should be able to fix issues, add new features and refactor appropriately.
 
 It is advisable of course to take the time to understand the portions of code you would like to change. Be sure to maintain a style consistent with the rest of the source code. I personally use `black` to handle python style, but occasionally prefer the freedom of deciding on my own.
 
-Unfortunately, there are no tests available to prevent blunders during development. This means that it's up to the developer to ensure that changes do what is intended.
-
 In general, the following hints apply:-
-* Run `Blender` from a terminal. This allows you to watch all output from the addon including errors when testing functionality.
+* Run `Blender` from a terminal. This allows you to watch all output from the add-on including errors when testing functionality.
 
 * Make small changes and test often.
 
@@ -125,7 +123,7 @@ In general, the following hints apply:-
 
 * When adding new properties, caution should be taken when defining `update` functions. Blenders documentation warns users about `Infinite Recursion`, but errors relating to this issue can be vague and seem unrelated to recursion.
 
-* If you feel that a piece of code is used often or that it could be useful in other areas of the addon, consider adding it in the `utils` module.
+* If you feel that a piece of code is used often or that it could be useful in other areas of the add-on, consider adding it in the `utils` module.
 
 * As part of a consistent style, I have made great effort to keep the length of functions reasonable. Less than `40 lines` is preferred.
 
